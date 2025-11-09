@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.sigal.insurance",
+  "serialNumber": "policy_001",
+  "teamIdentifier": "ABC123DEF4",
+  "organizationName": "SIGAL TPS",
+  "description": "Health Insurance Card",
+  "logoText": "SIGAL TPS",
+  "foregroundColor": "#FFFFFF",
+  "backgroundColor": "#4285F4",
+  "labelColor": "#000000",
+  "expirationDate": "2026-12-31T00:00:00Z",
+  "voided": false,
+  "genericPass": {
+    "primaryFields": [
+      {
+        "key": "holderName",
+        "label": "Cardholder",
+        "value": "John Doe"
+      },
+      {
+        "key": "insuranceNumber",
+        "label": "Policy Number",
+        "value": "INS-123456"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "provider",
+        "label": "Provider",
+        "value": "Blue Cross Blue Shield"
+      },
+      {
+        "key": "expiry",
+        "label": "Expires",
+        "value": "12.31.2026"
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "groupNumber",
+        "label": "Group Number",
+        "value": "GRP-001"
+      },
+      {
+        "key": "planType",
+        "label": "Plan Type",
+        "value": "PPO"
+      }
+    ],
+    "barcode": {
+      "message": "INS-123456",
+      "format": "PKBarcodeFormatQR",
+      "messageEncoding": "iso-8859-1"
+    }
+  }
+}
